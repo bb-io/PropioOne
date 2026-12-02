@@ -101,11 +101,11 @@ public class ProjectActions(InvocationContext invocationContext, IFileManagement
 
             Attributes = attributes.Any() ? attributes : null,
 
-            ProjectOriginator = null,
+            ProjectOriginator = string.IsNullOrWhiteSpace(input.ProjectOriginator) ? null : input.ProjectOriginator,
             DeliverableFormats = null,
             WorkflowName = null,
-            CreatedBy = null,
-            RequesterName = null
+            CreatedBy = string.IsNullOrWhiteSpace(input.CreatedBy) ? null : input.CreatedBy,
+            RequesterName = string.IsNullOrWhiteSpace(input.RequesterName) ? null : input.RequesterName
         };
 
         var createRequest = new RestRequest("/api/v1/project/create", Method.Post);

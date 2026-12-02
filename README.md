@@ -10,7 +10,7 @@ Documentation coming soon.
 
 ### Order
 
-- **Create order**: Creates a new order with source files and optional reference files.
+- **Create order**: Creates a new order with source files and optional reference files. Optional inputs include order originator, requester name and created by.
 - **Get order**: Retrieves details of a specific order, including quote details when available.
 - **Accept quote**: Accepts the latest quote for an order.
 - **Reject quote**: Rejects the latest quote for an order.

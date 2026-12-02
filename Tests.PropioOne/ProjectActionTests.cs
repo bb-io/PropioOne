@@ -25,6 +25,9 @@ public class ProjectActionTests : TestBase
             ProjectType= "Standard",
             TranslationFileType = "Form",
             ReferenceNumber = "REF123",
+            ProjectOriginator = "Test originator",
+            RequesterName = "Test requester",
+            CreatedBy = "Test creator",
             Instructions = "Please translate this document.",
             AttributeNames = new[] { "Attribute1", "Attribute2" },
             AttributeValues = new[] { "Value1", "Value2" }
@@ -40,7 +43,7 @@ public class ProjectActionTests : TestBase
     {
         var action = new ProjectActions(InvocationContext, FileManager);
 
-        var response = await action.GetProject(new() { ProjectId = "1849777" });
+        var response = await action.GetProject(new() { ProjectId = "8239894" });
 
         var json = Newtonsoft.Json.JsonConvert.SerializeObject(response);
         Console.WriteLine(json);
