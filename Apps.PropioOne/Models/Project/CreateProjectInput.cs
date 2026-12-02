@@ -41,6 +41,15 @@ namespace Apps.PropioOne.Models.Project
         [Display("Attribute Values")]
         public IEnumerable<string>? AttributeValues { get; set; }
 
+        [Display("Order originator")]
+        public string? ProjectOriginator { get; set; }
+
+        [Display("Requester name")]
+        public string? RequesterName { get; set; }
+
+        [Display("Created by")]
+        public string? CreatedBy { get; set; }
+
         [Display("Instructions")]
         public string? Instructions { get; set; }
 
